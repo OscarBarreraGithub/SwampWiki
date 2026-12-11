@@ -9,7 +9,7 @@
 - **Latest review:** SW-003 reproduced the same Dark Dimension question from SwampWiki search and Eigenquestions overview links. SW-004 found that a paper-specific question appears as an ordinary next direction under a broad topic. The source link is already typed, but the browse list includes it alongside topic links. See the dated entries for reproducible examples.
 - **Known review:** The independent audit and LZ pilot are complete. Root repeated the key counts and verified the LZ laboratory contribution. [Findings and decisions](docs/SW-005-independent-atlas-review.md).
 - **Unfinished.** The committed navigation candidate and the later experimental v13 build need reconciling. The latest Enterprise receipts inspected on December 11 belong to geophysics. The SwampWiki comparison below is pending.
-- **Next.** Recover the verified v13 fixes and check the unfinished v14 changes. Prototype paper profiles for Distance, Weak Gravity and Dark Dimension, then compare browser-only journeys with the current menus (SW-017).
+- **Next.** Build a browser-only slice in which a reader can start from a topic, method, result or paper and follow the same source-backed material in either direction. Test conjecture relevance and research approach as ways of finding these entries (SW-017, SW-018).
 - **Save:** Project folder /Users/emmy/Documents/SwampWiki. Eigenquestions is preserved at its existing domain/repository. Earlier research history remains in the upstream Git history and its notebook; this is the single active notebook for SwampWiki.
 
 ## 2026-12-11 — SW-014 — Public atlas paused
@@ -50,7 +50,17 @@ Codex root traced the existing browser navigator, paper and question IDs, source
 
 **Browser and decision.** Derive a small versioned profile index offline using existing IDs. Give the site a searchable topic index, pages with a few named narrower questions, related themes, and a paper page with an expandable reason for each displayed label. Preserve paths, direct links and primary-source access on small screens. Test equivalent entrances to the BPS question, the axion special case, KK decays entered through cosmology, and papers with thin coverage. On held-out paper families compare current navigation and keyword search with scored profiles and graph-assisted profiles. Check exact destinations, first-five sources, wrong foreground labels, steps taken, and recovery of assumptions. Expand only when this helps readers get to the right evidence. Production remains on its holding page.
 
+## 2026-12-11 — SW-018 — Broaden what readers can navigate
+
+Codex root counted the `destinations` array in the built November 18 SwampWiki catalog. Its 1,967 entries comprise 1,747 questions, 219 regions and one landmark. The tally excludes the separate fine-question and source indexes. The [scientific inventory](research/q025/geometry/FULL_SCIENCE_SCOPE.md) already includes 36,131 source claims, 4,110 derivations and linked assumptions, conventions and regimes. The imbalance arises partly from which records the text interface promotes to destinations.
+
+**Amendment to the pilot.** Give a reader a direct route to a named concept or conjecture, a construction, a method, a result, an open question or a paper. Each substantial entry can be found, linked and followed onwards. Use a small number of ordinary links relevant to the entry. Attach a result's assumptions and evidence at the point of use. Paper profiles and approach filters can help readers discover entries, while reviewed source relationships establish what a paper calculated or used.
+
+**Concrete acceptance test.** In the archived descriptions for [Obied et al.](https://arxiv.org/abs/2311.05318), the methods include a cosmological perturbation calculation and scale cuts on weak-lensing data. A reader should be able to start from KK gravitons, the use of weak lensing, or the paper title and reach the same qualified bound on the dark matter kick velocity. From the bound they should be able to find the assumptions and original evidence. Test the paper-to-method route as well. These are proposed browser journeys. This checkpoint updates the design and leaves the public holding page in place.
+
 ## Requests
+
+**SW-018 (summary).** Make the physics itself browsable across multiple kinds of entries, with questions as one of the available routes.
 
 **SW-017 (summary).** Turn overlapping conjecture relevance and the kind of work a paper does into a compact, interpretable profile, and identify how to make it useful in a clean browser interface.
 
