@@ -8,8 +8,8 @@
 - **Public site.** SwampWiki shows only “Under construction” as of December 11. The previous atlas release can be restored when the owner asks (SW-014).
 - **Latest review:** SW-003 reproduced the same Dark Dimension question from SwampWiki search and Eigenquestions overview links. SW-004 found that a paper-specific question appears as an ordinary next direction under a broad topic. The source link is already typed, but the browse list includes it alongside topic links. See the dated entries for reproducible examples.
 - **Known review:** The independent audit and LZ pilot are complete. Root repeated the key counts and verified the LZ laboratory contribution. [Findings and decisions](docs/SW-005-independent-atlas-review.md).
-- **Unfinished/attention:** SW-009 targets a release-quality Swampland graph over roughly ten Enterprise windows. Claude started the depth census and placement review. The first scoped builder task will take the tested shared-asset atlas into the actual build. The latest reported reset is 18:20 Eastern on November 20.
-- **Next:** Verify the real versioned build, then land and measure the Dark Dimension and Weak Gravity navigation repairs. Use the baseline and placement findings to drive the remaining branch fixes.
+- **Unfinished.** The committed navigation candidate and the later experimental v13 build need reconciling. The latest Enterprise receipts inspected on December 11 belong to geophysics. The SwampWiki comparison below is pending.
+- **Next.** Reproduce v13 from a clean checkout and freeze the benchmark for the first KK towers and dark matter journey. Keep the holding page up during this work (SW-015).
 - **Save:** Project folder /Users/emmy/Documents/SwampWiki. Eigenquestions is preserved at its existing domain/repository. Earlier research history remains in the upstream Git history and its notebook; this is the single active notebook for SwampWiki.
 
 ## 2026-12-11 — SW-014 — Public atlas paused
@@ -18,7 +18,23 @@ Codex root put a temporary switch in the production Worker so bookmarked atlas p
 
 Cloudflare reports version `9d51c9ad-adec-47a5-94ae-d01729bc5b04` at 100%. To reopen, set `UNDER_CONSTRUCTION` to `"false"` in [wrangler.toml](wrangler.toml) and deploy. The previous public atlas Worker version was `ec66b63a-8313-45bd-b7eb-25b680d77c58`.
 
+## 2026-12-11 — SW-015 — Set the next milestone for the research atlas
+
+Codex root compared the owner's requests, the saved research brief, the [independent review](docs/SW-005-independent-atlas-review.md), the [frozen routing evaluation](research/q025/evaluation/final-holdout/SCORED-REPORT.md), and the local Enterprise work. The verified candidate has a local Git checkpoint at `fa149f7`. Subsequent work in the separate experimental checkout reached v13. Its final locator review reports 399 passing tests and 49 browser checks, including a source qualification for the AdS/KK hierarchy. These are prior checks, not a new independent reproduction. The frozen test found no case where two equivalent wordings both reached the intended precise canonical question. It predates v13.
+
+**Agreed vision, recommended sequence.** The first demonstration should take a real researcher from a paragraph or a series of clicks to the same precise question, its evidence and a link a colleague can reopen. Use the following sequence.
+
+1. Recover the v13 input, builder and source locators from the experimental worktree. Rebuild in a clean checkout, verify old links and compare its menus against the committed candidate. Local evidence is in `Records/sw-006/runs/followup-130-1795266514/review.md`.
+2. Freeze paper-family holdouts and known source passages before choosing an encoder or tuning this route. Compare keyword search, embeddings, graph traversal and their combination on the same questions. Score exact destination, retrieval of primary evidence in the first five results, and false matches when a premise changes.
+3. Demonstrate KK towers to dark matter from extra dimensions and from cosmology. Review the physics behind each crossing. Give the destination a stable identity and allow its surrounding questions to depend on the route. Separate narrower topics, sideways connections and paper examples. Repeat on Weak Gravity, Distance and vacua.
+4. Test a fresh agent on a private preview. Route a paragraph, check the selected source, open the versioned URL in a second browser and test updating an already-open view. Let a researcher attach and share a work note. Start with the existing text navigator, URL and local note/export facilities.
+5. Invite collaborators to contribute the field's story, flag a misleading route, and try placing their own work. Keep first-pass organization automatic. Use the [new-corpus workflow](docs/atlas-corpus-workflow.md) to record what transfers. The private research brief describes the separate calculation benchmark. Reopen the domain on the owner's decision.
+
+This checkpoint records a plan. No atlas data, scoring run or deployment changed.
+
 ## Requests
+
+**SW-015 (summary).** Review the full SwampWiki vision, establish what exists, and prioritize the remaining work.
 
 **SW-014 (summary).** Show only “Under construction” on the public SwampWiki site for now.
 
