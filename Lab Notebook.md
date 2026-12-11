@@ -9,7 +9,7 @@
 - **Latest review:** SW-003 reproduced the same Dark Dimension question from SwampWiki search and Eigenquestions overview links. SW-004 found that a paper-specific question appears as an ordinary next direction under a broad topic. The source link is already typed, but the browse list includes it alongside topic links. See the dated entries for reproducible examples.
 - **Known review:** The independent audit and LZ pilot are complete. Root repeated the key counts and verified the LZ laboratory contribution. [Findings and decisions](docs/SW-005-independent-atlas-review.md).
 - **Unfinished.** The committed navigation candidate and the later experimental v13 build need reconciling. The latest Enterprise receipts inspected on December 11 belong to geophysics. The SwampWiki comparison below is pending.
-- **Next.** Build a browser-only slice in which a reader can start from a topic, method, result or paper and follow the same source-backed material in either direction. Test conjecture relevance and research approach as ways of finding these entries (SW-017, SW-018).
+- **Next.** Try the [Dark Dimension reading paths](research/navigation/sw019/index.html) with a fresh reader. Check which link they expect to follow from a mechanism, an observation and a paper. If the choices work, repeat on a different branch and compare against the existing menus (SW-019).
 - **Save:** Project folder /Users/emmy/Documents/SwampWiki. Eigenquestions is preserved at its existing domain/repository. Earlier research history remains in the upstream Git history and its notebook; this is the single active notebook for SwampWiki.
 
 ## 2026-12-11 — SW-014 — Public atlas paused
@@ -58,7 +58,17 @@ Codex root counted the `destinations` array in the built November 18 SwampWiki c
 
 **Concrete acceptance test.** In the archived descriptions for [Obied et al.](https://arxiv.org/abs/2311.05318), the methods include a cosmological perturbation calculation and scale cuts on weak-lensing data. A reader should be able to start from KK gravitons, the use of weak lensing, or the paper title and reach the same qualified bound on the dark matter kick velocity. From the bound they should be able to find the assumptions and original evidence. Test the paper-to-method route as well. These are proposed browser journeys. This checkpoint updates the design and leaves the public holding page in place.
 
+## 2026-12-11 — SW-019 — Give each click a scientific purpose
+
+**Reproduced.** Codex root opened the November extra-dimensions topic in Chrome. The menu offered 15 choices. The twelfth jumped to the detailed pseudo-Dirac dark matter paper motivated by the LZ event. Its only next topic was the page the reader had just left. The [census](docs/evidence/sw-005/direction-census.mjs) again found that menus could reach 1,959 of 1,966 destinations, while following progressively narrower topics reached 279. Reachability alone misses this dead end.
+
+**Tried.** Astra `reading_slice` built a [local reading study](research/navigation/sw019/index.html) covering three papers and ten entries. The first draft listed all nine entries on the home page. Root asked Astra to reduce it to three entrances and put the complete lookup behind a disclosure. The physical route follows a tower through population or decay, recoil, reduced structure growth and a measured limit. The observational route enters via cosmic shear and reaches the same result. The paper is directly accessible to readers who already know it. Source links include [the model-specific limit in the original paper](https://arxiv.org/pdf/2311.05318#page=7).
+
+**Observed and open.** Root exercised both entrances in Chrome at 390 and 1280 pixels with JavaScript disabled. They reached the same result address, the same paper and its assumptions. Paper-to-method navigation, Back, reload and horizontal fit passed. These links were written by hand. Whether an unfamiliar reader finds them intuitive, and whether the atlas can generate equally useful choices elsewhere, remain open. This is a research preview. The public holding page is unchanged.
+
 ## Requests
+
+**SW-019 (summary).** Diagnose why browsing feels shallow and convoluted and try a simpler path with genuine scientific depth.
 
 **SW-018 (summary).** Make the physics itself browsable across multiple kinds of entries, with questions as one of the available routes.
 
