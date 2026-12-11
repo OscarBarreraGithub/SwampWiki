@@ -9,7 +9,7 @@
 - **Latest review:** SW-003 reproduced the same Dark Dimension question from SwampWiki search and Eigenquestions overview links. SW-004 found that a paper-specific question appears as an ordinary next direction under a broad topic. The source link is already typed, but the browse list includes it alongside topic links. See the dated entries for reproducible examples.
 - **Known review:** The independent audit and LZ pilot are complete. Root repeated the key counts and verified the LZ laboratory contribution. [Findings and decisions](docs/SW-005-independent-atlas-review.md).
 - **Unfinished.** The committed navigation candidate and the later experimental v13 build need reconciling. The latest Enterprise receipts inspected on December 11 belong to geophysics. The SwampWiki comparison below is pending.
-- **Next.** Reproduce v13 from a clean checkout and freeze the benchmark for the first KK towers and dark matter journey. Keep the holding page up during this work (SW-015).
+- **Next.** Recover v13 and prototype a browser-only reading journey from either of two conjectures to one precise question. Compare it with the present menus and track the work the conjectures fail to describe (SW-015, SW-016).
 - **Save:** Project folder /Users/emmy/Documents/SwampWiki. Eigenquestions is preserved at its existing domain/repository. Earlier research history remains in the upstream Git history and its notebook; this is the single active notebook for SwampWiki.
 
 ## 2026-12-11 — SW-014 — Public atlas paused
@@ -32,7 +32,17 @@ Codex root compared the owner's requests, the saved research brief, the [indepen
 
 This checkpoint records a plan. No atlas data, scoring run or deployment changed.
 
+## 2026-12-11 — SW-016 — Give readers conjectures as overlapping entrances
+
+**Observed.** Codex root ran the reference [sr-744 frontend](https://github.com/sr-744/swampwiki) locally at revision `cda0fd3`. Its 19 claims and 24 relations support a plain reading panel. In Chrome, searching for Weak Gravity, clicking Magnetic WGC in the panel and reloading returned the same entry and its reference.
+
+**Decision.** The complete journey belongs in the web interface. Start with a readable topic index, ordinary topic pages, related questions with a short reason to follow each, and links to primary evidence. An agent can explain or guide any of the same pages. Treat conjecture families as overlapping landmarks. Group and order the next few questions by what the articles actually study. Let constructions, methods and observations provide additional entrances where conjectures describe a question poorly.
+
+**First comparison proposed.** Use a question about BPS black-hole extremality and light towers in infinite-distance limits as a two-entrance test. The [Gendler–Valenzuela paper](https://arxiv.org/abs/2004.10768) is in the corpus and supplies an explicit physical regime and evidence. Compare browser-only paths from Weak Gravity and Distance to the same scoped question against the current menus. Also try a KK dark-matter decay question to expose coverage gaps. Measure correct destination, clicks, source access, and whether each connection has a defensible reason. The reference interaction was verified. The conjecture-based organization is a proposal to test in a local preview.
+
 ## Requests
+
+**SW-016 (summary).** Make the map fully browsable on the web, inspect the sr-744 wiki as a frontend reference, and explore conjectures as overlapping coordinates for the literature.
 
 **SW-015 (summary).** Review the full SwampWiki vision, establish what exists, and prioritize the remaining work.
 
