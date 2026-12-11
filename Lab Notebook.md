@@ -5,14 +5,22 @@
 - **Project/question:** SW-005 and SW-006 ask how the Swampland wiki can narrow scientific questions coherently, lead readers to evidence, and stay readable at desktop and phone widths. SW-007 restores active supervision from the owner's project conversation and continuous Enterprise work.
 - **Known:** The owner explicitly chose the text navigator we built and only its Swampland parts, not the separate sr-744/swampwiki prototype. The accepted source release is Eigenquestions commit 387e95edb11aca883cbf1d05ceba9513bfd1e364. Keep scientific scopes, source qualifications and adjacent literature in the curated Swampland collection; remove the all-physics navigation and graphical views from this product.
 - **Known checks/save:** The verified navigation candidate passes all 158 tests and the static check. Claude’s browser measured early paper links and fewer repeat downloads on the 67-question group. A separate candidate branch holds the checked source.
-- **Known hosting:** https://swampwiki.com/ is live. Production Worker version ec66b63a-8313-45bd-b7eb-25b680d77c58 serves both domains; certificates and redirects are verified. All 23 public-content checks and 42 retired-route checks pass. Live browser navigation opens a topic and returns to the collection with New path.
+- **Public site.** SwampWiki shows only “Under construction” as of December 11. The previous atlas release can be restored when the owner asks (SW-014).
 - **Latest review:** SW-003 reproduced the same Dark Dimension question from SwampWiki search and Eigenquestions overview links. SW-004 found that a paper-specific question appears as an ordinary next direction under a broad topic. The source link is already typed, but the browse list includes it alongside topic links. See the dated entries for reproducible examples.
 - **Known review:** The independent audit and LZ pilot are complete. Root repeated the key counts and verified the LZ laboratory contribution. [Findings and decisions](docs/SW-005-independent-atlas-review.md).
 - **Unfinished/attention:** SW-009 targets a release-quality Swampland graph over roughly ten Enterprise windows. Claude started the depth census and placement review. The first scoped builder task will take the tested shared-asset atlas into the actual build. The latest reported reset is 18:20 Eastern on November 20.
 - **Next:** Verify the real versioned build, then land and measure the Dark Dimension and Weak Gravity navigation repairs. Use the baseline and placement findings to drive the remaining branch fixes.
 - **Save:** Project folder /Users/emmy/Documents/SwampWiki. Eigenquestions is preserved at its existing domain/repository. Earlier research history remains in the upstream Git history and its notebook; this is the single active notebook for SwampWiki.
 
+## 2026-12-11 — SW-014 — Public atlas paused
+
+Codex root put a temporary switch in the production Worker so bookmarked atlas pages and the homepage show the same message. Chrome confirmed the sole visible text was “Under construction” on the apex, the www redirect, an existing atlas question, and the asset and agent routes checked. These returned HTTP 503 after any redirect. All 120 repository tests passed.
+
+Cloudflare reports version `9d51c9ad-adec-47a5-94ae-d01729bc5b04` at 100%. To reopen, set `UNDER_CONSTRUCTION` to `"false"` in [wrangler.toml](wrangler.toml) and deploy. The previous public atlas Worker version was `ec66b63a-8313-45bd-b7eb-25b680d77c58`.
+
 ## Requests
+
+**SW-014 (summary).** Show only “Under construction” on the public SwampWiki site for now.
 
 **SW-001 (summary):** Pause expansion of Eigenquestions; configure the newly purchased Namecheap domain swampwiki.com and its GitHub/Cloudflare deployment for only the existing text-based Swampland navigation.
 

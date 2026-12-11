@@ -8,6 +8,9 @@ routes = [
   { pattern = "www.swampwiki.com", custom_domain = true }
 ]
 
+[vars]
+UNDER_CONSTRUCTION = "true"
+
 [assets]
 directory = "./dist"
 binding = "ASSETS"
