@@ -9,7 +9,7 @@
 - **Latest review:** SW-003 reproduced the same Dark Dimension question from SwampWiki search and Eigenquestions overview links. SW-004 found that a paper-specific question appears as an ordinary next direction under a broad topic. The source link is already typed, but the browse list includes it alongside topic links. See the dated entries for reproducible examples.
 - **Known review:** The independent audit and LZ pilot are complete. Root repeated the key counts and verified the LZ laboratory contribution. [Findings and decisions](docs/SW-005-independent-atlas-review.md).
 - **Unfinished.** The committed navigation candidate and the later experimental v13 build need reconciling. The latest Enterprise receipts inspected on December 11 belong to geophysics. The SwampWiki comparison below is pending.
-- **Next.** Try the [Dark Dimension reading paths](research/navigation/sw019/index.html) with a fresh reader. Check which link they expect to follow from a mechanism, an observation and a paper. If the choices work, repeat on a different branch and compare against the existing menus (SW-019).
+- **Next.** Restart from the corpus. Take a region such as KK towers, identify the distinct bodies of work and the literature supporting each, and test whether the choices still make sense when a prominent paper is withheld. The hand-built reading study is an example of presentation.
 - **Save:** Project folder /Users/emmy/Documents/SwampWiki. Eigenquestions is preserved at its existing domain/repository. Earlier research history remains in the upstream Git history and its notebook; this is the single active notebook for SwampWiki.
 
 ## 2026-12-11 — SW-014 — Public atlas paused
@@ -66,7 +66,15 @@ Codex root counted the `destinations` array in the built November 18 SwampWiki c
 
 **Observed and open.** Root exercised both entrances in Chrome at 390 and 1280 pixels with JavaScript disabled. They reached the same result address, the same paper and its assumptions. Paper-to-method navigation, Back, reload and horizontal fit passed. These links were written by hand. Whether an unfamiliar reader finds them intuitive, and whether the atlas can generate equally useful choices elsewhere, remain open. This is a research preview. The public holding page is unchanged.
 
+## 2026-12-14 — SW-020 — Recover the original prompts and reset the design brief
+
+Codex root compared this conversation’s CLI history with its recorded user messages from November 3 through December 14. There were 199 prompts and replies from the owner, including one form response whose question and answer matched across the two representations. Root saved the user text in a private Markdown file under the main checkout’s `.local/sources/` and read it back against the CLI history. This is a dated snapshot of this thread. The project notebook records summaries. The separately archived source conversations remain local.
+
+**Amendment to SW-019.** Giving a single paper equal billing with broad subjects exposed a deeper mistake. The ten-entry study explained routes to a paper selected in advance. It did not establish which scientific branches the literature supports. Resume from the frozen corpus, graph, embeddings and source evidence. Compare several scientifically distinct directions within one region, check their coverage and scope, and withhold a prominent paper to see whether the organization survives. Keep papers, methods, constructions and results directly accessible in the browser. The public site still served its holding page at this checkpoint.
+
 ## Requests
+
+**SW-020 (summary).** Establish where the project left off, check preservation of the owner's original prompts, and recover the starting point for a restart.
 
 **SW-019 (summary).** Diagnose why browsing feels shallow and convoluted and try a simpler path with genuine scientific depth.
 
