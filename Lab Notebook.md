@@ -9,7 +9,7 @@
 - **Latest review:** SW-003 reproduced the same Dark Dimension question from SwampWiki search and Eigenquestions overview links. SW-004 found that a paper-specific question appears as an ordinary next direction under a broad topic. The source link is already typed, but the browse list includes it alongside topic links. See the dated entries for reproducible examples.
 - **Known review:** The independent audit and LZ pilot are complete. Root repeated the key counts and verified the LZ laboratory contribution. [Findings and decisions](docs/SW-005-independent-atlas-review.md).
 - **Unfinished.** The committed navigation candidate and the later experimental v13 build need reconciling. The latest Enterprise receipts inspected on December 11 belong to geophysics. The SwampWiki comparison below is pending.
-- **Next.** Restart from the corpus. Take a region such as KK towers, identify the distinct bodies of work and the literature supporting each, and test whether the choices still make sense when a prominent paper is withheld. The hand-built reading study is an example of presentation.
+- **Organization (SW-021).** A small set of named directions helped group familiar terms while changing many local neighbors. The KK clusters were sensitive to resampling. Next compare a text index and an expandable table on the same evidence, including cases where the same method has different physical applications.
 - **Save:** Project folder /Users/emmy/Documents/SwampWiki. Eigenquestions is preserved at its existing domain/repository. Earlier research history remains in the upstream Git history and its notebook; this is the single active notebook for SwampWiki.
 
 ## 2026-12-11 — SW-014 — Public atlas paused
@@ -72,7 +72,19 @@ Codex root compared this conversation’s CLI history with its recorded user mes
 
 **Amendment to SW-019.** Giving a single paper equal billing with broad subjects exposed a deeper mistake. The ten-entry study explained routes to a paper selected in advance. It did not establish which scientific branches the literature supports. Resume from the frozen corpus, graph, embeddings and source evidence. Compare several scientifically distinct directions within one region, check their coverage and scope, and withhold a prominent paper to see whether the organization survives. Keep papers, methods, constructions and results directly accessible in the browser. The public site still served its holding page at this checkpoint.
 
+## 2026-12-14 — SW-021 — Test how much structure a few named directions retain
+
+Codex root compared 6,477 papers with question vectors from the frozen November 5 input. The [reproduction script](docs/evidence/sw-021/compare_directions.py) gives the pinned command, subject patterns, folds and baselines. Each fold used four fifths of the papers to estimate topic directions from title matches. Both the query paper and its ten neighbors came from the remaining fifth. A paper could not retrieve itself.
+
+**Observed.** Projecting onto the span of 16 named directions increased the share of neighbors with the same title term from 43.35% to 47.67%, averaged over 2,325 paper–term pairs. Only 29.59% of the original neighbors remained. Sixteen principal components kept 38.90% of neighbors and gave 41.01% term agreement. The terms are rough proxies. Scientific relevance and the usefulness of a route need independent evaluation.
+
+**Coverage and sensitivity.** Maximizing additional literal matches alone selected inflation, black holes, axions, dark matter and KK modes. Among 170 papers naming KK or Kaluza–Klein in a title or extracted question, omitting [one paper](https://arxiv.org/abs/2311.05318) preserved all other Ward assignments at 5, 8 and 12 groups. Across 40 random 85% samples, median adjusted Rand agreement with the full partition on retained papers was 0.414, 0.440 and 0.480. A successful single omission can miss considerable instability.
+
+**Open test.** Compare overlapping subject entrances and local distinctions based on evidence. For example, a [KK spectrum calculation](https://arxiv.org/abs/1603.02289) also tests a numerical method and gives a dark matter model. Both the spectral and phenomenological routes should retain that evidence. Check where a reviewed premise would fix an omission in text matching. This was an offline study. The frozen inputs, site navigation and public deployment are unchanged.
+
 ## Requests
+
+**SW-021 (summary).** Research how to represent and group papers, steer organization with expert input and keep context while zooming into a subject in a browser.
 
 **SW-020 (summary).** Establish where the project left off, check preservation of the owner's original prompts, and recover the starting point for a restart.
 
