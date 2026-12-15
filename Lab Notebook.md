@@ -9,7 +9,7 @@
 - **Latest review:** SW-003 reproduced the same Dark Dimension question from SwampWiki search and Eigenquestions overview links. SW-004 found that a paper-specific question appears as an ordinary next direction under a broad topic. The source link is already typed, but the browse list includes it alongside topic links. See the dated entries for reproducible examples.
 - **Known review:** The independent audit and LZ pilot are complete. Root repeated the key counts and verified the LZ laboratory contribution. [Findings and decisions](docs/SW-005-independent-atlas-review.md).
 - **Unfinished.** The committed navigation candidate and the later experimental v13 build need reconciling. The latest Enterprise receipts inspected on December 11 belong to geophysics. The SwampWiki comparison below is pending.
-- **Organization (SW-021).** A small set of named directions helped group familiar terms while changing many local neighbors. The KK clusters were sensitive to resampling. Next compare a text index and an expandable table on the same evidence, including cases where the same method has different physical applications.
+- **Navigation study (SW-022).** Start with named topics and keep evidence accessible from a text link. A local study tested 25 designs. An automated walkthrough reached source page links from a subject on both desktop and phone. First-time readers still need to try the routes.
 - **Save:** Project folder /Users/emmy/Documents/SwampWiki. Eigenquestions is preserved at its existing domain/repository. Earlier research history remains in the upstream Git history and its notebook; this is the single active notebook for SwampWiki.
 
 ## 2026-12-11 — SW-014 — Public atlas paused
@@ -82,7 +82,19 @@ Codex root compared 6,477 papers with question vectors from the frozen November 
 
 **Open test.** Compare overlapping subject entrances and local distinctions based on evidence. For example, a [KK spectrum calculation](https://arxiv.org/abs/1603.02289) also tests a numerical method and gives a dark matter model. Both the spectral and phenomenological routes should retain that evidence. Check where a reviewed premise would fix an omission in text matching. This was an offline study. The frozen inputs, site navigation and public deployment are unchanged.
 
+## 2026-12-14 — SW-022 — Check whether a reader can navigate without a plot
+
+Codex root and ten Astra agents compared a topic index, a concept index, an expandable matrix, a two-axis selection and a projected map in a local study. The input contained 8,473 question records and 17,937 method records. The 107 provisional groups were arranged under 13 editorial headings. Membership changed under resampling. With the best local result among the six tested projections, an average of 28.36% of each record's ten closest original neighbors remained in its projected top ten. This measures preservation of embedding neighborhoods. Establishing physical equivalence requires separate review.
+
+The reviewer found that a topic search led directly to a dense plot and that browser Back skipped the topic after inspecting a record. The revised index leads to named branches. In a browser walkthrough at desktop and phone widths, a reader could follow a mass spectrum to dark matter, inspect a question and its page references, and retrace the route. A separate test hid paper titles in the interface. All five views still supported navigation. These were automated checks. Test whether first-time readers can choose an unprompted branch and explain how they got there before drawing conclusions about usability.
+
+The second pass expanded the local comparison into five families with five working views each. All 25 rendered with paper titles removed from the browser response. Checks covered URL replay, keyboard access, narrow screens and the distinction between a term match and a documented link. On one fixed path two keyboard shortcuts and a shorter list of links reduced the number of Tab presses from 66 to 29. Readability and first-time comprehension remain open questions. The separate design survey recorded 56 references.
+
+The study and comparison materials stay local. The public site and frozen scientific inputs were unchanged. No deployment.
+
 ## Requests
+
+**SW-022 (summary).** Compare methods of organizing and exploring scientific records, collect visualization references and include human navigation in the review.
 
 **SW-021 (summary).** Research how to represent and group papers, steer organization with expert input and keep context while zooming into a subject in a browser.
 
